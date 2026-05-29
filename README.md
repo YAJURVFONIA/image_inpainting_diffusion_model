@@ -722,7 +722,6 @@ Four modifications were made to the guided-diffusion codebase for CT compatibili
 
 ## License
 
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
 
 The LIDC-IDRI dataset is subject to the [TCIA Data Usage Policy](https://wiki.cancerimagingarchive.net/display/Public/Data+Usage+Policies+and+Restrictions). The guided-diffusion and RePaint codebases are subject to their respective MIT licenses.
 
@@ -737,4 +736,4 @@ The LIDC-IDRI dataset is subject to the [TCIA Data Usage Policy](https://wiki.ca
 
 ---
 
-*Built for M.Tech final project — Department of [Department Name], [University Name]*
+*Built for M.Tech final project — Department of Mathematical and Computational Sciences, NITK Surathkal*
